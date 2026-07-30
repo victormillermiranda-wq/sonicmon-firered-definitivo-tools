@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "project": "sonicmon-firered-definitivo-ptbr",
+  "channel": "stable",
+  "stable": {
+    "version": "0.1.0",
+    "engine_url": "https://raw.githubusercontent.com/victormillermiranda-wq/sonicmon-firered-definitivo-tools/main/engine/0.1.0/engine.ps1",
+    "engine_sha256": "8C0AEF3E36E239049FC4038665E9CD0F089316CA2ABACCAA8066CD9C9D92CD5B",
+    "require_authenticode": false,
+    "minimum_bootstrap_version": "1.0.0",
+    "notes": "Fundacao stable inicial: SELF_TEST, validacao da ROM, copia isolada verificada, perfil e checkpoints."
+  }
+}

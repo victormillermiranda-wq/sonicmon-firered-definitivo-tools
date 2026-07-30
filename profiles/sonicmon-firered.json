@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "sonicmon-firered-definitivo-ptbr",
+    "original_author": "The Pech",
+    "preserve_kanto_structure": true
+  },
+  "title": {
+    "main": "SONICMON",
+    "original_credit": "Jogo original: The Pech",
+    "remix_credit": "Tradução e remixagem: Victor Miller - Planeta Sonic"
+  },
+  "completion": {
+    "remaining_pokemon_names": 0,
+    "remaining_pokemon_visuals": 0,
+    "coverage_percent": 100
+  }
+}
